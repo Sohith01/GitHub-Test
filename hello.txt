@@ -1,0 +1,2 @@
+Hello GitHub!
+My MacBook Air M2 is successfully configured with Git and GitHub.
